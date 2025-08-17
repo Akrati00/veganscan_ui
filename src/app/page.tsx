@@ -84,7 +84,7 @@ const PhoneMockup = ({ images }: PhoneMockupProps) => {
         setCurrentImageIndex(
           (prevIndex) => (prevIndex + 1) % images.length
         );
-      }, 4000);
+      }, 3000);
 
       return () => clearInterval(slideshowInterval);
     }
@@ -102,7 +102,7 @@ const PhoneMockup = ({ images }: PhoneMockupProps) => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 1 }}
+            transition={{ duration: 0.5}}
             className="w-full h-full object-cover"
           />
         </AnimatePresence>
@@ -177,7 +177,7 @@ export default function VeganScanLandingPage() {
                 exit="exit"
                 transition={{
                   x: { type: "spring", stiffness: 300, damping: 30 },
-                  opacity: { duration: 0.2 },
+                  opacity: { duration: 0.4 },
                 }}
                 className="w-full absolute top-1/2 -translate-y-1/2 flex flex-col items-center text-center md:items-start md:text-left"
               >
